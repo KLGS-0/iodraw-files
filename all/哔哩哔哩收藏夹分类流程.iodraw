@@ -114,17 +114,6 @@
         <mxCell id="0dfn4pIGLW6kiz-zySp--94" value="&lt;span style=&quot;text-align: left;&quot;&gt;MMD&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1480" y="3960" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--95" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="0dfn4pIGLW6kiz-zySp--99" target="0dfn4pIGLW6kiz-zySp--94" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--96" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="0dfn4pIGLW6kiz-zySp--99" target="0dfn4pIGLW6kiz-zySp--93" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1540" y="3930" />
-              <mxPoint x="1700" y="3930" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
         <mxCell id="0dfn4pIGLW6kiz-zySp--99" value="余下" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1320" y="3840" width="120" height="60" as="geometry" />
         </mxCell>
@@ -452,7 +441,7 @@
           <mxGeometry x="1000" y="3960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-186" value="我的世界" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="1370" y="4090" width="120" height="60" as="geometry" />
+          <mxGeometry x="840" y="3960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-203" value="文件管理器(临时)" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="3080" y="3960" width="120" height="60" as="geometry" />
