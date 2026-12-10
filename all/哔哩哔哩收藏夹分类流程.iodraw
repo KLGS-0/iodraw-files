@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) ioDraw.com/3.6.1 Chrome/124.0.6367.49 Electron/30.0.0 Safari/537.36" version="24.7.17">
   <diagram name="第 1 页" id="M6tRW5jWzARfsib-VE_3">
-    <mxGraphModel dx="6380" dy="3275" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="3000" math="0" shadow="0">
+    <mxGraphModel dx="2127" dy="1092" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="3000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -453,41 +453,6 @@
         </mxCell>
         <mxCell id="RgeDwSck6HSfPF77V_Z8-24" value="软件(用)" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1640" y="1480" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--57" value="专项" style="swimlane;startSize=0;verticalAlign=bottom;fontStyle=0" parent="1" vertex="1">
-          <mxGeometry x="680" y="3400" width="120" height="920" as="geometry">
-            <mxRectangle x="480" y="1040" width="50" height="40" as="alternateBounds" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--58" value="快速学习" style="rounded=0;whiteSpace=wrap;html=1;" parent="0dfn4pIGLW6kiz-zySp--57" vertex="1">
-          <mxGeometry y="120" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--59" value="AI，API" style="rounded=0;whiteSpace=wrap;html=1;" parent="0dfn4pIGLW6kiz-zySp--57" vertex="1">
-          <mxGeometry y="200" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--60" value="GitHub" style="rounded=0;whiteSpace=wrap;html=1;" parent="0dfn4pIGLW6kiz-zySp--57" vertex="1">
-          <mxGeometry y="280" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--62" value="网络" style="rounded=0;whiteSpace=wrap;html=1;" parent="0dfn4pIGLW6kiz-zySp--57" vertex="1">
-          <mxGeometry y="440" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--63" value="Chrome相关" style="rounded=0;whiteSpace=wrap;html=1;" parent="0dfn4pIGLW6kiz-zySp--57" vertex="1">
-          <mxGeometry y="520" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--64" value="办公软件" style="rounded=0;whiteSpace=wrap;html=1;" parent="0dfn4pIGLW6kiz-zySp--57" vertex="1">
-          <mxGeometry y="600" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--65" value="FFmpeg" style="rounded=0;whiteSpace=wrap;html=1;" parent="0dfn4pIGLW6kiz-zySp--57" vertex="1">
-          <mxGeometry y="680" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--66" value="远程控制相关内容" style="rounded=0;whiteSpace=wrap;html=1;" parent="0dfn4pIGLW6kiz-zySp--57" vertex="1">
-          <mxGeometry y="760" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--67" value="健身" style="rounded=0;whiteSpace=wrap;html=1;" parent="0dfn4pIGLW6kiz-zySp--57" vertex="1">
-          <mxGeometry y="40" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--68" value="我的世界" style="rounded=0;whiteSpace=wrap;html=1;" parent="0dfn4pIGLW6kiz-zySp--57" vertex="1">
-          <mxGeometry y="840" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="0dfn4pIGLW6kiz-zySp--69" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="0dfn4pIGLW6kiz-zySp--70" edge="1">
           <mxGeometry relative="1" as="geometry">
