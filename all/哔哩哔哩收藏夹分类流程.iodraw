@@ -926,7 +926,7 @@
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-13" value="清单一览" style="swimlane;startSize=0;verticalAlign=bottom;fontStyle=0" vertex="1" parent="1">
           <mxGeometry x="200" y="760" width="120" height="3480" as="geometry">
-            <mxRectangle x="480" y="1040" width="50" height="40" as="alternateBounds" />
+            <mxRectangle x="200" y="760" width="50" height="40" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-26" value="干工作" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
@@ -1097,8 +1097,8 @@
         <mxCell id="F29GL3zcmLq3KxSrE_HW-91" value="纯看" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
           <mxGeometry y="2980" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-84" value="失效" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="20" y="4130" width="120" height="60" as="geometry" />
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-84" value="失效" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry y="3400" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
