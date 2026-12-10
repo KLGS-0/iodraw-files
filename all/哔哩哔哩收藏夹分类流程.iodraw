@@ -965,6 +965,21 @@
         <mxCell id="F29GL3zcmLq3KxSrE_HW-25" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="720" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-26" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="780" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-27" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="840" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-28" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="730" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-29" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="790" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-30" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="850" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
