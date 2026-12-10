@@ -1204,13 +1204,13 @@
           <mxGeometry x="1640" y="2160" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-164" value="手工" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1040" y="1760" width="120" height="60" as="geometry" />
+          <mxGeometry x="2000" y="2040" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-165" value="生活知识" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1040" y="1820" width="120" height="60" as="geometry" />
+          <mxGeometry x="2000" y="2100" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-166" value="没用小知识" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1040" y="1880" width="120" height="60" as="geometry" />
+          <mxGeometry x="2000" y="2160" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-176" value="失效" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="800" y="1940" width="120" height="60" as="geometry" />
@@ -1219,7 +1219,7 @@
           <mxGeometry x="1000" y="3900" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-182" value="武术" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1840" y="2040" width="120" height="60" as="geometry" />
+          <mxGeometry x="1880" y="2040" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-185" value="鸣潮动画" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1000" y="3960" width="120" height="60" as="geometry" />
