@@ -259,7 +259,7 @@
           <mxGeometry x="2640" y="3960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-13" value="清单一览" style="swimlane;startSize=0;verticalAlign=bottom;fontStyle=0" parent="1" vertex="1">
-          <mxGeometry x="400" y="3120" width="360" height="1400" as="geometry">
+          <mxGeometry x="400" y="3120" width="360" height="1480" as="geometry">
             <mxRectangle x="200" y="760" width="50" height="40" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
