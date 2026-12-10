@@ -318,7 +318,7 @@
           <mxGeometry y="40" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-49" value="&lt;span style=&quot;text-align: left;&quot;&gt;二次元类待整&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="F29GL3zcmLq3KxSrE_HW-13" vertex="1">
-          <mxGeometry y="520" width="120" height="60" as="geometry" />
+          <mxGeometry y="190" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-50" value="玄离199" style="rounded=0;whiteSpace=wrap;html=1;" parent="F29GL3zcmLq3KxSrE_HW-13" vertex="1">
           <mxGeometry y="700" width="120" height="60" as="geometry" />
@@ -538,6 +538,9 @@
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-257" value="武术" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="3520" y="3600" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rCmP7NZS_SVJS1P8Jno8-4" value="&lt;span style=&quot;text-align: left;&quot;&gt;二次元类待整&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="410" y="3320" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
