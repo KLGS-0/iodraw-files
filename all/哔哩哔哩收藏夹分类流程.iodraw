@@ -1123,16 +1123,16 @@
           <mxGeometry x="3360" y="3600" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-120" value="干工作" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="800" y="1820" width="120" height="60" as="geometry" />
+          <mxGeometry x="1520" y="2040" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-121" value="谈工作" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="800" y="1880" width="120" height="60" as="geometry" />
+          <mxGeometry x="1520" y="2100" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-122" value="找工作" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="800" y="1940" width="120" height="60" as="geometry" />
+          <mxGeometry x="1520" y="2160" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-123" value="文件管理器(临时)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="800" y="2000" width="120" height="60" as="geometry" />
+          <mxGeometry x="1360" y="1880" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-124" value="二次元·寻" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="800" y="2120" width="120" height="60" as="geometry" />
