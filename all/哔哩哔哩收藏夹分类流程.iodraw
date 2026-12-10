@@ -631,12 +631,6 @@
         <mxCell id="0dfn4pIGLW6kiz-zySp--104" value="是否是专项" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1640" y="3720" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--178" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="0dfn4pIGLW6kiz-zySp--112" target="0dfn4pIGLW6kiz-zySp--177" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="0dfn4pIGLW6kiz-zySp--112" value="是否是IT类内容" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="2800" y="3440" width="120" height="60" as="geometry" />
-        </mxCell>
         <mxCell id="0dfn4pIGLW6kiz-zySp--113" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="0dfn4pIGLW6kiz-zySp--117" target="0dfn4pIGLW6kiz-zySp--147" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="3460" y="4280" as="targetPoint" />
