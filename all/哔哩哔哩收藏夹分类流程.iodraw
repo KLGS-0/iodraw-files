@@ -1135,10 +1135,10 @@
           <mxGeometry x="1360" y="1880" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-128" value="健身" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="800" y="2540" width="120" height="60" as="geometry" />
+          <mxGeometry x="1040" y="2360" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-129" value="快速学习" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="800" y="2600" width="120" height="60" as="geometry" />
+          <mxGeometry x="1040" y="2420" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-137" value="单项事" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="800" y="3080" width="120" height="60" as="geometry" />
@@ -1267,7 +1267,7 @@
           <mxGeometry x="1360" y="2180" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-202" value="IT类(挂起)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1360" y="2960" width="120" height="60" as="geometry" />
+          <mxGeometry x="1360" y="2720" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
