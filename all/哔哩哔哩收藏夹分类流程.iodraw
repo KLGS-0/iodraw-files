@@ -1032,76 +1032,76 @@
           <mxGeometry x="40" y="1380" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-53" value="干工作" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="790" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2220" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-54" value="谈工作" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="850" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2280" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-55" value="找工作" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="910" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2340" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-56" value="文件管理器(临时)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="970" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2400" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-57" value="二次元·寻" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1090" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2520" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-58" value="IT类待整" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1150" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2580" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-59" value="软件推荐" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1270" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2700" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-60" value="软件下载(待搞)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1330" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2760" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-61" value="健身" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1510" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2940" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-62" value="快速学习" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1570" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="3000" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-63" value="AI，API" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1630" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="3060" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-64" value="GitHub" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1690" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="3120" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-65" value="网络" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1750" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="3180" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-66" value="Chrome相关" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1810" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="3240" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-67" value="办公软件" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1870" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="3300" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-68" value="ffmpeg" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1930" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="3360" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-69" value="远程控制相关内容" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1990" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="3420" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-70" value="单项事" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="2050" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="3480" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-71" value="使用学习" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="2110" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="3540" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-72" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="730" width="120" height="60" as="geometry" />
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-72" value="IT类(挂起)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="2160" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-73" value="&lt;span style=&quot;text-align: left;&quot;&gt;二次元类待整&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1030" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2460" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-74" value="玄离199" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1210" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2640" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-75" value="软件下载(有了)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1450" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2880" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-76" value="软件下载(看看)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1390" width="120" height="60" as="geometry" />
+          <mxGeometry x="40" y="2820" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
