@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) ioDraw.com/3.6.1 Chrome/124.0.6367.49 Electron/30.0.0 Safari/537.36" version="24.7.17">
   <diagram name="第 1 页" id="M6tRW5jWzARfsib-VE_3">
-    <mxGraphModel dx="406" dy="518" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="3000" math="0" shadow="0">
+    <mxGraphModel dx="676" dy="863" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="3000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -959,9 +959,6 @@
         <mxCell id="F29GL3zcmLq3KxSrE_HW-24" value="我的世界" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
           <mxGeometry y="840" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-25" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
-          <mxGeometry y="40" width="120" height="60" as="geometry" />
-        </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-26" value="干工作" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="780" width="120" height="60" as="geometry" />
         </mxCell>
@@ -971,7 +968,7 @@
         <mxCell id="F29GL3zcmLq3KxSrE_HW-28" value="找工作" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="900" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-29" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-29" value="文件管理器(临时)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-30" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
@@ -1030,6 +1027,9 @@
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-48" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="2100" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-25" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="720" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
