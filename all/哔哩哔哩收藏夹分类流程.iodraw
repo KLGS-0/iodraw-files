@@ -1260,12 +1260,6 @@
         <mxCell id="F29GL3zcmLq3KxSrE_HW-177" value="二次元·寻" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1000" y="3600" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-180" value="壁纸推荐" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1000" y="3660" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-181" value="MMD" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1000" y="3720" width="120" height="60" as="geometry" />
-        </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-182" value="武术" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1000" y="3900" width="120" height="60" as="geometry" />
         </mxCell>
