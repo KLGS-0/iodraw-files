@@ -327,9 +327,6 @@
         <mxCell id="F29GL3zcmLq3KxSrE_HW-46" value="远程控制相关内容" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
           <mxGeometry y="1300" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-47" value="单项事" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
-          <mxGeometry y="1360" width="120" height="60" as="geometry" />
-        </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-25" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
           <mxGeometry y="40" width="120" height="60" as="geometry" />
         </mxCell>
@@ -392,9 +389,6 @@
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-68" value="胶·工具" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
           <mxGeometry x="120" y="1120" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-72" value="IT类(挂起)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
-          <mxGeometry y="1420" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-73" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;span style=&quot;color: rgb(24, 25, 28); font-family: &amp;quot;PingFang SC&amp;quot;, HarmonyOS_Regular, &amp;quot;Helvetica Neue&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 500; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;电脑问题解决(软件内部)&lt;/span&gt;&lt;br&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
           <mxGeometry x="120" y="280" width="120" height="60" as="geometry" />
