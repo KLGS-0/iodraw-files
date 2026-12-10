@@ -278,9 +278,6 @@
         <mxCell id="F29GL3zcmLq3KxSrE_HW-31" value="二次元·寻" style="rounded=0;whiteSpace=wrap;html=1;" parent="F29GL3zcmLq3KxSrE_HW-13" vertex="1">
           <mxGeometry y="580" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-32" value="IT类待整" style="rounded=0;whiteSpace=wrap;html=1;" parent="F29GL3zcmLq3KxSrE_HW-13" vertex="1">
-          <mxGeometry y="640" width="120" height="60" as="geometry" />
-        </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-34" value="软件推荐" style="rounded=0;whiteSpace=wrap;html=1;" parent="F29GL3zcmLq3KxSrE_HW-13" vertex="1">
           <mxGeometry y="760" width="120" height="60" as="geometry" />
         </mxCell>
@@ -318,7 +315,7 @@
           <mxGeometry y="40" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-49" value="&lt;span style=&quot;text-align: left;&quot;&gt;二次元类待整&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="F29GL3zcmLq3KxSrE_HW-13" vertex="1">
-          <mxGeometry y="190" width="120" height="60" as="geometry" />
+          <mxGeometry y="160" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-50" value="玄离199" style="rounded=0;whiteSpace=wrap;html=1;" parent="F29GL3zcmLq3KxSrE_HW-13" vertex="1">
           <mxGeometry y="700" width="120" height="60" as="geometry" />
@@ -418,6 +415,9 @@
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-119" value="失效" style="rounded=0;whiteSpace=wrap;html=1;" parent="F29GL3zcmLq3KxSrE_HW-13" vertex="1">
           <mxGeometry x="240" y="760" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rCmP7NZS_SVJS1P8Jno8-4" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry y="100" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-258" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="F29GL3zcmLq3KxSrE_HW-101" target="F29GL3zcmLq3KxSrE_HW-232" edge="1">
           <mxGeometry relative="1" as="geometry" />
@@ -539,8 +539,8 @@
         <mxCell id="F29GL3zcmLq3KxSrE_HW-257" value="武术" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="3520" y="3600" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="rCmP7NZS_SVJS1P8Jno8-4" value="&lt;span style=&quot;text-align: left;&quot;&gt;二次元类待整&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="410" y="3320" width="120" height="60" as="geometry" />
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-32" value="IT类待整" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="270" y="3220" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
