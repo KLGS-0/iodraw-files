@@ -1261,7 +1261,7 @@
           <mxGeometry x="1000" y="3600" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-182" value="武术" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1000" y="3900" width="120" height="60" as="geometry" />
+          <mxGeometry x="1840" y="2040" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-183" value="初音未来" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1000" y="3960" width="120" height="60" as="geometry" />
@@ -1274,12 +1274,6 @@
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-186" value="我的世界" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1000" y="4140" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-187" value="曲儿" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1000" y="3840" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-188" value="纯看" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1000" y="3780" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
