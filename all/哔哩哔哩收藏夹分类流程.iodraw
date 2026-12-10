@@ -977,9 +977,6 @@
         <mxCell id="F29GL3zcmLq3KxSrE_HW-32" value="IT类待整" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="1140" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-33" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="1200" width="120" height="60" as="geometry" />
-        </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-34" value="默认收藏夹" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="1260" width="120" height="60" as="geometry" />
         </mxCell>
@@ -1030,6 +1027,9 @@
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-49" value="&lt;span style=&quot;text-align: left;&quot;&gt;二次元类待整&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="1020" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-50" value="玄离199" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1200" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
