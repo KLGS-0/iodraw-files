@@ -935,7 +935,7 @@
           <mxGeometry x="2640" y="3960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-13" value="清单一览" style="swimlane;startSize=0;verticalAlign=bottom;fontStyle=0" vertex="1" parent="1">
-          <mxGeometry x="40" y="760" width="280" height="3480" as="geometry">
+          <mxGeometry x="40" y="760" width="320" height="3480" as="geometry">
             <mxRectangle x="200" y="760" width="50" height="40" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -1071,6 +1071,45 @@
         <mxCell id="F29GL3zcmLq3KxSrE_HW-76" value="胶·喷涂笔涂" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
           <mxGeometry y="2080" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-107" value="手工" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="190" y="2350" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-108" value="生活知识" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="200" y="2640" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-109" value="没用小知识" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="200" y="2700" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-110" value="壁纸推荐" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="200" y="2760" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-111" value="MMD" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="200" y="2820" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-112" value="武术" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="200" y="3000" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-113" value="初音未来" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="200" y="3060" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-114" value="战双鸣潮" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="200" y="3120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-115" value="鸣潮动画" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="200" y="3180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-116" value="我的世界" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="200" y="3240" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-117" value="曲儿" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="200" y="2940" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-118" value="纯看" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="200" y="2880" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-119" value="失效" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="F29GL3zcmLq3KxSrE_HW-13">
+          <mxGeometry x="200" y="3300" width="120" height="60" as="geometry" />
+        </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-101" value="&lt;span style=&quot;text-align: left;&quot;&gt;IT类待整&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="3200" y="3480" width="120" height="60" as="geometry" />
         </mxCell>
@@ -1082,45 +1121,6 @@
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-106" value="找工作" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="3360" y="3600" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-107" value="手工" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="3440" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-108" value="生活知识" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="3500" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-109" value="没用小知识" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="3560" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-110" value="壁纸推荐" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="3620" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-111" value="MMD" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="3680" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-112" value="武术" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="3860" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-113" value="初音未来" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="3920" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-114" value="战双鸣潮" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="3980" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-115" value="鸣潮动画" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="4040" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-116" value="我的世界" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="4100" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-117" value="曲儿" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="3800" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-118" value="纯看" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="3740" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-119" value="失效" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="40" y="4160" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
