@@ -538,6 +538,9 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0dfn4pIGLW6kiz-zySp--81" target="F29GL3zcmLq3KxSrE_HW-101">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="0dfn4pIGLW6kiz-zySp--81" value="是否是二次元或IT" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="2480" y="3360" width="120" height="60" as="geometry" />
         </mxCell>
@@ -1103,7 +1106,7 @@
           <mxGeometry y="3400" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-101" value="&lt;span style=&quot;text-align: left;&quot;&gt;IT类待整&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="2489.75" y="3490" width="120" height="60" as="geometry" />
+          <mxGeometry x="3200" y="3480" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
