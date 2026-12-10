@@ -89,7 +89,7 @@
           <mxGeometry x="1480" y="3600" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="0dfn4pIGLW6kiz-zySp--87" value="战双鸣潮" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="1120" y="3960" width="120" height="60" as="geometry" />
+          <mxGeometry x="1000" y="3900" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="0dfn4pIGLW6kiz-zySp--88" value="初音未来" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1240" y="3960" width="120" height="60" as="geometry" />
@@ -109,7 +109,7 @@
           <mxGeometry x="1800" y="3960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="0dfn4pIGLW6kiz-zySp--93" value="&lt;span style=&quot;text-align: left;&quot;&gt;壁纸推荐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="1640" y="3960" width="120" height="60" as="geometry" />
+          <mxGeometry x="1480" y="3960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="0dfn4pIGLW6kiz-zySp--94" value="&lt;span style=&quot;text-align: left;&quot;&gt;MMD&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1360" y="3960" width="120" height="60" as="geometry" />
@@ -441,7 +441,7 @@
           <mxGeometry x="1000" y="3960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-186" value="我的世界" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="880" y="3960" width="120" height="60" as="geometry" />
+          <mxGeometry x="1000" y="4020" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-203" value="文件管理器(临时)" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="3080" y="3960" width="120" height="60" as="geometry" />
