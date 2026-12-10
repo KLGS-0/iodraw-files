@@ -1034,10 +1034,10 @@
         <mxCell id="F29GL3zcmLq3KxSrE_HW-53" value="游戏攻略" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="2220" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-54" value="谈工作" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-54" value="留着用" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="2280" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-55" value="找工作" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="F29GL3zcmLq3KxSrE_HW-55" value="没啥用" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="2340" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-56" value="文件管理器(临时)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
