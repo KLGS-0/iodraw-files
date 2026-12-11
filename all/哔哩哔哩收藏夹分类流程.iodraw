@@ -542,7 +542,7 @@
         <mxCell id="F29GL3zcmLq3KxSrE_HW-257" value="武术" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="3520" y="3600" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="qDpF_SIkV_NIqUk9Id-D-1" value="&lt;span style=&quot;text-align: left;&quot;&gt;IT知识&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="qDpF_SIkV_NIqUk9Id-D-1" value="&lt;span style=&quot;text-align: left;&quot;&gt;使用教程&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="2800" y="3900" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
