@@ -456,10 +456,7 @@
           <mxGeometry x="3080" y="3960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-211" value="AI，API" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="3080" y="4320" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="F29GL3zcmLq3KxSrE_HW-212" value="GitHub" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="3080" y="4380" width="120" height="60" as="geometry" />
+          <mxGeometry x="3080" y="4260" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-226" value="网络" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="3080" y="4020" width="120" height="60" as="geometry" />
@@ -468,10 +465,10 @@
           <mxGeometry x="3080" y="4080" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-229" value="ffmpeg" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="3080" y="4200" width="120" height="60" as="geometry" />
+          <mxGeometry x="3080" y="4140" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-230" value="远程控制相关内容" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="3080" y="4260" width="120" height="60" as="geometry" />
+          <mxGeometry x="3080" y="4200" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="F29GL3zcmLq3KxSrE_HW-232" value="干工作" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="3280" y="3600" width="120" height="60" as="geometry" />
