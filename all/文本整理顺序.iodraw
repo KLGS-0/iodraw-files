@@ -4,6 +4,12 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="Bmwv_heYs5smxRQZshAL-28" value="矩阵.txt" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Bmwv_heYs5smxRQZshAL-26" value="矩阵.txt" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="920" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
         <mxCell id="QX7AiPN__2uwLQ27SLXq-2" value="封笔、IT笔记内文件" style="swimlane;startSize=0;fontStyle=0;align=left;verticalAlign=bottom;" parent="1" vertex="1">
           <mxGeometry x="1520" y="40" width="360" height="1000" as="geometry">
             <mxRectangle x="1640" y="40" width="50" height="40" as="alternateBounds" />
@@ -666,12 +672,6 @@
         </mxCell>
         <mxCell id="TJxgWDmwU-3Qm5CRCzaI-38" value="3.散事.txt" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="-640" y="1080" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-26" value="矩阵.txt" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="920" y="120" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-28" value="矩阵.txt" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1050" y="120" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
