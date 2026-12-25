@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) ioDraw.com/3.6.1 Chrome/124.0.6367.49 Electron/30.0.0 Safari/537.36" version="24.7.17">
   <diagram name="第 1 页" id="aUFf117jgX8lVeDBaX0I">
-    <mxGraphModel dx="2619" dy="442" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="2000" math="0" shadow="0">
+    <mxGraphModel dx="3501" dy="771" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="2000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -666,88 +666,6 @@
         </mxCell>
         <mxCell id="TJxgWDmwU-3Qm5CRCzaI-38" value="3.散事.txt" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="-640" y="1080" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-1" value="&lt;div&gt;U盘电脑文件同步.txt&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="610" y="170" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Bmwv_heYs5smxRQZshAL-3" target="Bmwv_heYs5smxRQZshAL-1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-3" value="搁置事项" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=3;" vertex="1" parent="1">
-          <mxGeometry x="610" y="50" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="670" y="230" as="sourcePoint" />
-            <mxPoint x="670.0000000000005" y="290" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-5" value="&lt;div&gt;会说话.txt&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="610" y="290" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" target="Bmwv_heYs5smxRQZshAL-8">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="670" y="349.9999999999998" as="sourcePoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Bmwv_heYs5smxRQZshAL-8" target="Bmwv_heYs5smxRQZshAL-9">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-8" value="&lt;div&gt;快速提炼信息.txt&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="610" y="410" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-9" value="&lt;div&gt;软件集.txt&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="610" y="530" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" target="Bmwv_heYs5smxRQZshAL-11">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="670" y="589.9999999999998" as="sourcePoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-11" value="&lt;div&gt;远程控制.txt&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="610" y="650" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-12" value="鸣潮" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="730" y="50" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-13" value="矩阵.txt" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="730" y="170" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" target="Bmwv_heYs5smxRQZshAL-13">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="790" y="110" as="sourcePoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="790" y="230" as="sourcePoint" />
-            <mxPoint x="790.0000000000005" y="290" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-16" value="鸣潮.txt" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="730" y="290" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" target="Bmwv_heYs5smxRQZshAL-19">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="790" y="349.9999999999998" as="sourcePoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Bmwv_heYs5smxRQZshAL-19" target="Bmwv_heYs5smxRQZshAL-20">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-19" value="&lt;div&gt;鸣潮声骸养成&lt;span style=&quot;background-color: initial;&quot;&gt;.txt&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="730" y="410" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-20" value="&lt;div&gt;鸣潮手法&lt;span style=&quot;background-color: initial;&quot;&gt;.txt&lt;/span&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="730" y="530" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" target="Bmwv_heYs5smxRQZshAL-22">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="790" y="589.9999999999998" as="sourcePoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="Bmwv_heYs5smxRQZshAL-22" value="&lt;div&gt;鸣潮洗声骸记录&lt;span style=&quot;background-color: initial;&quot;&gt;.txt&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="730" y="650" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
