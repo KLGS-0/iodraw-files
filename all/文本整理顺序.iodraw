@@ -671,7 +671,7 @@
           <mxGeometry x="920" y="120" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="Bmwv_heYs5smxRQZshAL-28" value="矩阵.txt" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1060" y="120" width="120" height="60" as="geometry" />
+          <mxGeometry x="1040" y="120" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
